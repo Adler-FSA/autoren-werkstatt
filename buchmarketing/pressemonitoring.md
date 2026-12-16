@@ -18,9 +18,20 @@ Interne Presseakte / Private press record. Keine öffentliche Veröffentlichung.
 
 Versand durch den Autor bestätigt; Zustellung und redaktionelle Annahme nicht bestätigt. / Sending confirmed by the author; delivery and editorial acceptance unconfirmed.
 
+## Versandrunde 02 / Outreach round 02
+
+| Medium | Kontakt / Contact | Versand / Sent | Rückmeldung / Response |
+|---|---|---|---|
+| Radio Darmstadt | sekretariat@radiodarmstadt.de | 16.12.2026 | Offen / Pending |
+| hr2-kultur | hr2@hr.de | 16.12.2026 | Offen / Pending |
+| Literaturland Hessen | literaturland@hr.de | 16.12.2026 | Offen / Pending |
+| Literatur Radio Hörbahn | kontakt@literaturradiohoerbahn.com | 16.12.2026 | Offen / Pending |
+| Deutschlandfunk Kultur | hoererservice@deutschlandradio.de | 16.12.2026 | Automatische Empfangsbestätigung / Automated acknowledgement |
+
 ## Rückmeldungen / Responses
 
-Noch keine gemeldet. / None reported.
+- 16.12.2026, 17:09: Deutschlandradio bestätigt den Eingang automatisch. Redaktionelle Antwort oder Interviewzusage steht aus. / Automated receipt confirmed; editorial response or interview invitation pending.
+- Insgesamt 12 Anfragen, eine automatische Empfangsbestätigung, keine persönliche Rückmeldung gemeldet. / 12 enquiries, one automated acknowledgement, no personal response reported.
 
 ## Interviewanfragen / Interview requests
 
