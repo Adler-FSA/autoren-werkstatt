@@ -9,3 +9,5 @@ Privates Autorenarchiv / Private author archive.
 - Aktuelle SEO-Werkstatt: https://souveraenes-geburtsrecht.de/werkstatt/seo.html
 
 Für die private Buch-Werkstatt: Repository herunterladen, Ordnerstruktur vollständig entpacken und `ein-souveraenes-geburtsrecht/index.html` lokal öffnen. HTML-Funktionen mit Browser-Speichern benötigen eine geeignete lokale HTTP-Umgebung. Der GitHub-Dateibetrachter stellt HTML als Quelltext dar. Keine öffentliche Veröffentlichung des Manuskripts.
+
+- [Autorenlesungen – interne Werkstatt / Private reading workshop](autorenlesungen/README.md): Gesamtkonzept A01–A10, Veranstaltungsformate und Wiedereinstieg.
